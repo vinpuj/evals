@@ -8,7 +8,8 @@
     "build": "tsc && vite build && node offline.mjs",
     "preview": "vite preview",
     "e2e": "playwright test",
-    "format": "prettier --write src tests e2e *.ts *.mjs index.html"
+    "format": "prettier --write src tests e2e *.ts *.mjs index.html",
+    "check": "npm test && npm run build && npm run e2e"
   },
   "repository": {
     "type": "git",
